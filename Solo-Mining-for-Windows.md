@@ -23,7 +23,7 @@ rpcallowip=127.0.0.1
 ![Editing run.bat](https://i.imgur.com/kvYpdxO.jpg)
 3. Copy and paste the following configuration
 ```
-cpuminer -a yespower -o http://127.0.0.1:34229 —-no-longpoll -u (same as rpcuser) -p (same as rpcpassword) --coinbase-addr=(Your sugarchain address) -t1(add more threads for more hashing power)
+cpuminer -a yespower -o http://127.0.0.1:34229 --no-longpoll -u (same as rpcuser) -p (same as rpcpassword) --coinbase-addr=(Your sugarchain address) -t1(add more threads for more hashing power)
 ```
 ![Miner Configuration](https://i.imgur.com/N4jsuON.jpg)
 4. Save and close batch file

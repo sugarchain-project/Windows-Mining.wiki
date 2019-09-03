@@ -29,7 +29,7 @@ cpuminer -a yespower -o http://127.0.0.1:34229 --no-longpoll -u (same as rpcuser
 4. Save and close batch file
 
 ## Step 3: Start Mining!!
-1. **Important** Makre sure wallet is running the whole time when mining
+1. **Important** Make sure wallet is running the whole time when mining
 2. Go to batch file and run
 3. Congrats, your mining!!!
 ![Solo Mining!](https://i.imgur.com/GZ46QNp.jpg)

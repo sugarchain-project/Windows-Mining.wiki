@@ -1,5 +1,5 @@
 # Mining On Windows
-This is a tutorial for solo mining for Windows 10
+This is a tutorial for solo mining on Windows 10
 
 ## Step 1: Wallet Configuration
 1. Run Sugarchain Wallet

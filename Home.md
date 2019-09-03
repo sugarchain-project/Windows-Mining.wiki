@@ -1,0 +1,30 @@
+# Mining On Windows
+This is a tutorial for solo mining for Windows 10
+
+## Step 1: Wallet Configuration
+1. Run Sugarchain Wallet
+2. Go to **Settings**>>**Options**>>**Open Configuration File**
+![Test Image 1](https://imgur.com/a/2t1TWYC)
+3. Copy and paste the following into the text file:
+```
+server=1
+rpcuser=(anything)
+rpcpassword=(anything)
+rpcallowip=127.0.0.1
+```
+4. Save and restart wallet
+
+
+## Step 2: Miner Configuration
+1. Download latest cpuminer: https://github.com/cryptozeny/cpuminer-opt-sugarchain/releases
+2. Extract and edit run.bat file (or you can create your own)
+3. Copy and paste the following configuration
+```
+cpuminer -a yespower -o http://127.0.0.1:34229 -u (same as rpcuser) -p (same as rpcpassword) --coinbase-addr=(Your sugarchain address) -t1(add more threads for more hashing power)
+```
+4. Save and close batch file
+
+## Step 3: Start Mining!!
+1. **Important** Makre sure wallet is running the whole time when mining
+2. Go to batch file and run
+3. Congrats, your mining!!!

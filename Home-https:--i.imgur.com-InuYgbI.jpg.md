@@ -4,7 +4,7 @@ This is a tutorial for solo mining for Windows 10
 ## Step 1: Wallet Configuration
 1. Run Sugarchain Wallet
 2. Go to **Settings**>>**Options**>>**Open Configuration File**
-![Test Image 1](https://imgur.com/a/2t1TWYC)
+![Opening Configuration file](https://i.imgur.com/1wTpezU.jpg)
 3. Copy and paste the following into the text file:
 ```
 server=1
@@ -12,6 +12,7 @@ rpcuser=(anything)
 rpcpassword=(anything)
 rpcallowip=127.0.0.1
 ```
+![Wallet Configuration text file](https://i.imgur.com/InuYgbI.jpg)
 4. Save and restart wallet
 
 

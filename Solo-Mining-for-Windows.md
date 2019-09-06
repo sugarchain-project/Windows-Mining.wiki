@@ -1,4 +1,4 @@
-# Mining On Windows
+# Solo Mining On Windows
 This is a tutorial for solo mining on Windows 10
 
 ## Step 1: Wallet Configuration
